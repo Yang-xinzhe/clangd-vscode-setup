@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clangd VS Code Setup"
+  short_description: "Configure clangd and VS Code for C/C++ projects"
+  default_prompt: "Use $clangd-vscode-setup to configure clangd and VS Code for this C/C++ project."
